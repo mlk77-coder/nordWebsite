@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Contact Form Confirmation</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        .header { background: #f8f9fa; padding: 20px; text-align: center; }
+        .content { padding: 20px; }
+        .consultation-id { 
+            background: #e9ecef; 
+            padding: 15px; 
+            margin: 20px 0; 
+            border-left: 4px solid #007bff;
+            font-weight: bold;
+        }
+        .footer { background: #f8f9fa; padding: 20px; text-align: center; font-size: 12px; }
+        
+        .consultation-details { 
+            background: #e9ecef; 
+            padding: 20px; 
+            margin: 20px 0; 
+            border-radius: 5px;
+            border-left: 4px solid #007bff;
+        }
+        .detail-row { margin: 10px 0; }
+        .detail-label { font-weight: bold; display: inline-block; width: 120px; }
+        .consultation-id { 
+            background: #007bff; 
+            color: white;
+            padding: 15px; 
+            margin: 20px 0; 
+            border-radius: 5px;
+            font-weight: bold;
+            text-align: center;
+        }
+        
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Thank You for Contacting Us!</h1>
+        </div>
+        
+        <div class="content">
+            <p>Dear {{ $contactForm->name }},</p>
+            
+            <p>Thank you for reaching out to us.</p>
+            
+            <p>We have successfully received your message, and a member of our team has been assigned to review your request immediately.</p>
+            
+            <p>We will follow up with a detailed response as soon as our review is complete.</p>
+            
+            <p>Thank you for contacting us.</p>
+            
+            
+            
+            <div class="consultation-details">
+                <h3>Consultation Details:</h3>
+                <div class="detail-row">
+                    <span class="detail-label">Date:</span> {{ $booking ? \Carbon\Carbon::parse($booking->date)->format('F j, Y') : 'Not scheduled' }}
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Time:</span> {{ $booking ? \Carbon\Carbon::parse($booking->start_time)->format('g:i A') . ' - ' . \Carbon\Carbon::parse($booking->end_time)->format('g:i A') : 'Not scheduled' }}
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Service:</span> {{ $contactForm->service_type }}
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Company:</span> {{ $contactForm->company }}
+                </div>
+            </div>
+            
+            
+            
+            <!-- Consultation ID Section -->
+            <div class="consultation-id">
+                Consultation ID: MSG-{{ $contactForm->id }}
+            </div>
+            
+            <p>Sincerely, Support Team</p>
+        </div>
+        
+        <div class="footer">
+            <p>&copy; {{ date('Y') }} NordSafe-EHS. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>

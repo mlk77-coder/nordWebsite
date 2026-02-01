@@ -1,0 +1,94 @@
+[02-Oct-2025 11:38:00 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/nordbnyl/backend.nordsafe-ehs.com/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/nordbnyl/backend.nordsafe-ehs.com/vendor/composer/autoload_real.php(25): require()
+#1 /home/nordbnyl/backend.nordsafe-ehs.com/vendor/autoload.php(22): ComposerAutoloaderInitc514d8f7b9fc5970bdd94287905ef584::getLoader()
+#2 /home/nordbnyl/backend.nordsafe-ehs.com/artisan(10): require('/home/nordbnyl/...')
+#3 {main}
+  thrown in /home/nordbnyl/backend.nordsafe-ehs.com/vendor/composer/platform_check.php on line 22
+[02-Oct-2025 11:41:42 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/nordbnyl/backend.nordsafe-ehs.com/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/nordbnyl/backend.nordsafe-ehs.com/vendor/composer/autoload_real.php(25): require()
+#1 /home/nordbnyl/backend.nordsafe-ehs.com/vendor/autoload.php(22): ComposerAutoloaderInitc514d8f7b9fc5970bdd94287905ef584::getLoader()
+#2 /home/nordbnyl/backend.nordsafe-ehs.com/artisan(10): require('/home/nordbnyl/...')
+#3 {main}
+  thrown in /home/nordbnyl/backend.nordsafe-ehs.com/vendor/composer/platform_check.php on line 22
+[02-Oct-2025 11:41:47 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/nordbnyl/backend.nordsafe-ehs.com/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/nordbnyl/backend.nordsafe-ehs.com/vendor/composer/autoload_real.php(25): require()
+#1 /home/nordbnyl/backend.nordsafe-ehs.com/vendor/autoload.php(22): ComposerAutoloaderInitc514d8f7b9fc5970bdd94287905ef584::getLoader()
+#2 /home/nordbnyl/backend.nordsafe-ehs.com/artisan(10): require('/home/nordbnyl/...')
+#3 {main}
+  thrown in /home/nordbnyl/backend.nordsafe-ehs.com/vendor/composer/platform_check.php on line 22
+[02-Oct-2025 11:44:06 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/nordbnyl/backend.nordsafe-ehs.com/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/nordbnyl/backend.nordsafe-ehs.com/vendor/composer/autoload_real.php(25): require()
+#1 /home/nordbnyl/backend.nordsafe-ehs.com/vendor/autoload.php(22): ComposerAutoloaderInitc514d8f7b9fc5970bdd94287905ef584::getLoader()
+#2 /home/nordbnyl/backend.nordsafe-ehs.com/artisan(10): require('/home/nordbnyl/...')
+#3 {main}
+  thrown in /home/nordbnyl/backend.nordsafe-ehs.com/vendor/composer/platform_check.php on line 22
+[02-Oct-2025 11:44:10 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/nordbnyl/backend.nordsafe-ehs.com/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/nordbnyl/backend.nordsafe-ehs.com/vendor/composer/autoload_real.php(25): require()
+#1 /home/nordbnyl/backend.nordsafe-ehs.com/vendor/autoload.php(22): ComposerAutoloaderInitc514d8f7b9fc5970bdd94287905ef584::getLoader()
+#2 /home/nordbnyl/backend.nordsafe-ehs.com/artisan(10): require('/home/nordbnyl/...')
+#3 {main}
+  thrown in /home/nordbnyl/backend.nordsafe-ehs.com/vendor/composer/platform_check.php on line 22
+[02-Oct-2025 12:34:49 UTC] PHP Warning:  require(/home/nordbnyl/backend.nordsafe-ehs.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/nordbnyl/backend.nordsafe-ehs.com/artisan on line 10
+[02-Oct-2025 12:34:49 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nordbnyl/backend.nordsafe-ehs.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/nordbnyl/backend.nordsafe-ehs.com/artisan:10
+Stack trace:
+#0 {main}
+  thrown in /home/nordbnyl/backend.nordsafe-ehs.com/artisan on line 10
+[02-Oct-2025 12:35:00 UTC] PHP Warning:  require(/home/nordbnyl/backend.nordsafe-ehs.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/nordbnyl/backend.nordsafe-ehs.com/artisan on line 10
+[02-Oct-2025 12:35:00 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nordbnyl/backend.nordsafe-ehs.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/nordbnyl/backend.nordsafe-ehs.com/artisan:10
+Stack trace:
+#0 {main}
+  thrown in /home/nordbnyl/backend.nordsafe-ehs.com/artisan on line 10
+[02-Oct-2025 12:35:09 UTC] PHP Warning:  require(/home/nordbnyl/backend.nordsafe-ehs.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/nordbnyl/backend.nordsafe-ehs.com/artisan on line 10
+[02-Oct-2025 12:35:09 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nordbnyl/backend.nordsafe-ehs.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/nordbnyl/backend.nordsafe-ehs.com/artisan:10
+Stack trace:
+#0 {main}
+  thrown in /home/nordbnyl/backend.nordsafe-ehs.com/artisan on line 10
+[02-Oct-2025 13:51:51 UTC] PHP Warning:  require(/home/nordbnyl/backend.nordsafe-ehs.com/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/nordbnyl/backend.nordsafe-ehs.com/index.php on line 34
+[02-Oct-2025 13:51:51 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nordbnyl/backend.nordsafe-ehs.com/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/nordbnyl/backend.nordsafe-ehs.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/nordbnyl/backend.nordsafe-ehs.com/index.php on line 34
+[02-Oct-2025 13:51:55 UTC] PHP Warning:  require(/home/nordbnyl/backend.nordsafe-ehs.com/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/nordbnyl/backend.nordsafe-ehs.com/index.php on line 34
+[02-Oct-2025 13:51:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nordbnyl/backend.nordsafe-ehs.com/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/nordbnyl/backend.nordsafe-ehs.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/nordbnyl/backend.nordsafe-ehs.com/index.php on line 34
+[02-Oct-2025 13:51:56 UTC] PHP Warning:  require(/home/nordbnyl/backend.nordsafe-ehs.com/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/nordbnyl/backend.nordsafe-ehs.com/index.php on line 34
+[02-Oct-2025 13:51:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nordbnyl/backend.nordsafe-ehs.com/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/nordbnyl/backend.nordsafe-ehs.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/nordbnyl/backend.nordsafe-ehs.com/index.php on line 34
+[02-Oct-2025 13:51:58 UTC] PHP Warning:  require(/home/nordbnyl/backend.nordsafe-ehs.com/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/nordbnyl/backend.nordsafe-ehs.com/index.php on line 34
+[02-Oct-2025 13:51:58 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nordbnyl/backend.nordsafe-ehs.com/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/nordbnyl/backend.nordsafe-ehs.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/nordbnyl/backend.nordsafe-ehs.com/index.php on line 34
+[31-Oct-2025 15:59:22 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 346
+[31-Oct-2025 15:59:34 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 346
+[31-Oct-2025 15:59:56 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 346
+[31-Oct-2025 16:02:13 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 346
+[31-Oct-2025 16:02:13 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 346
+[31-Oct-2025 16:02:13 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 346
+[31-Oct-2025 16:02:21 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 346
+[31-Oct-2025 16:02:21 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 346
+[31-Oct-2025 16:02:21 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 346
+[31-Oct-2025 16:04:50 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 347
+[31-Oct-2025 16:04:50 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 347
+[31-Oct-2025 16:04:51 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 347
+[31-Oct-2025 16:05:36 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 347
+[31-Oct-2025 16:05:40 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 347
+[31-Oct-2025 16:05:42 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 347
+[31-Oct-2025 16:05:43 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 347
+[31-Oct-2025 16:07:42 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 347
+[31-Oct-2025 16:08:20 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 347
+[31-Oct-2025 16:08:25 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 347
+[31-Oct-2025 16:08:25 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 347
+[31-Oct-2025 16:08:25 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 347
+[31-Oct-2025 16:09:13 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 347
+[31-Oct-2025 16:09:13 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 347
+[31-Oct-2025 16:09:13 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Api\SettingController::calculateOfferDuration() in /home/nordbnyl/backend.nordsafe-ehs.com/app/Http/Controllers/Api/SettingController.php on line 347
