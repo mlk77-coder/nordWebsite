@@ -8,7 +8,7 @@ import { Switch } from "@/components/ui/switch";
 import { Input } from "@/components/ui/input";
 import { toast } from "sonner";
 
-const LARAVEL_API_URL = import.meta.env.VITE_LARAVEL_API_URL || 'https://backend.nordsafe-ehs.com/api';
+const LARAVEL_API_URL = import.meta.env.VITE_LARAVEL_API_URL || 'http://localhost:8000/api';
 
 const OfferSettingsPage = () => {
   const [isOfferActive, setIsOfferActive] = useState(false);

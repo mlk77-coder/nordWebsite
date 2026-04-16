@@ -44,7 +44,7 @@ const SingleBlog = () => {
         
         // Fetch from Laravel API
         if (id) {
-          const response = await fetch(`${import.meta.env.VITE_API_URL || 'http://localhost:8000'}/api/blogs/${id}`);
+          const response = await fetch(`${import.meta.env.VITE_LARAVEL_API_URL || 'http://localhost:8000/api'}/blogs/${id}`);
           
           if (!response.ok) {
             throw new Error('Blog not found');

@@ -26,7 +26,7 @@ import { Plus, Edit, Trash2, Upload, X } from "lucide-react";
 
 const LARAVEL_API_URL =
   import.meta.env.VITE_LARAVEL_API_URL ||
-  "https://backend.nordsafe-ehs.com/api";
+  "http://localhost:8000/api";
 
 const ResourcesSettingsPage = () => {
   const [resources, setResources] = useState([]);

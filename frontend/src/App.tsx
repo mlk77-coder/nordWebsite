@@ -39,6 +39,7 @@ import TicketsPage from "./pages/settings/tickets/page";
 import AnalyticsSettingsPage from "./pages/settings/analytics/page";
 import BlogStatisticsPage from "./pages/settings/blogStatistics/page";
 import ContactForms from "./pages/settings/contact-forms/page";
+import CookieConsent from "./components/CookieConsent";
 
 
 const queryClient = new QueryClient();
@@ -50,6 +51,7 @@ const App = () => (
         <TooltipProvider>
           <Toaster />
           <Sonner />
+          <CookieConsent />
           <BrowserRouter>
             <Routes>
               <Route path="/" element={<Index />} />

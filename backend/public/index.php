@@ -1,22 +1,6 @@
 <?php
-// CORS HEADERS - ADD THIS AT THE VERY TOP
-header('Access-Control-Allow-Origin: https://nordsafe-ehs.com');
-header('Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS, PATCH');
-header('Access-Control-Allow-Headers: Content-Type, Authorization, X-Requested-With, X-CSRF-TOKEN, Accept, Origin');
-header('Access-Control-Allow-Credentials: true');
-header('Access-Control-Max-Age: 86400');
-
-// Handle preflight OPTIONS requests
-if ($_SERVER['REQUEST_METHOD'] == 'OPTIONS') {
-    if (isset($_SERVER['HTTP_ACCESS_CONTROL_REQUEST_METHOD'])) {
-        header("Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS, PATCH");
-    }
-    if (isset($_SERVER['HTTP_ACCESS_CONTROL_REQUEST_HEADERS'])) {
-        header("Access-Control-Allow-Headers: {$_SERVER['HTTP_ACCESS_CONTROL_REQUEST_HEADERS']}");
-    }
-    http_response_code(200);
-    exit();
-}
+// CORS is handled by Laravel middleware - see config/cors.php and app/Http/Middleware/ForceCors.php
+// DO NOT add CORS headers here as it causes duplicate header issues
 
 use Illuminate\Foundation\Application;
 use Illuminate\Http\Request;

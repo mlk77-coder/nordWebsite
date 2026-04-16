@@ -6,7 +6,7 @@ import { BookOpen, Shield, AlertTriangle, Users, Download } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { usePageVisitTracking, useAnalytics } from "@/hooks/useAnalytics";
 
-const LARAVEL_API_URL = import.meta.env.VITE_LARAVEL_API_URL || 'https://backend.nordsafe-ehs.com/api';
+const LARAVEL_API_URL = import.meta.env.VITE_LARAVEL_API_URL || 'http://localhost:8000/api';
 
 const DownloadableResources = () => {
   const { t } = useLanguage();

@@ -17,7 +17,7 @@ class Kernel extends HttpKernel
          \App\Http\Middleware\ForceCors::class,
         // \App\Http\Middleware\TrustHosts::class,
         \App\Http\Middleware\TrustProxies::class,
-        \Illuminate\Http\Middleware\HandleCors::class, // ← Make sure this line exists
+        // \Illuminate\Http\Middleware\HandleCors::class, // Disabled - using ForceCors instead
         \App\Http\Middleware\PreventRequestsDuringMaintenance::class,
         \Illuminate\Foundation\Http\Middleware\ValidatePostSize::class,
         \App\Http\Middleware\TrimStrings::class,

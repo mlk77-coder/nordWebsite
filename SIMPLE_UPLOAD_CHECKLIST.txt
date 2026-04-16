@@ -1,0 +1,84 @@
+═══════════════════════════════════════════════════════════════
+  CPANEL UPLOAD CHECKLIST - Fix Blog 404 Error
+═══════════════════════════════════════════════════════════════
+
+📁 UPLOAD LOCATION:
+   C:\Users\lenovo\OneDrive\Desktop\nord\nord\website\frontend\dist
+
+🎯 DESTINATION:
+   cPanel for nordsafe-ehs.com → public_html/
+
+═══════════════════════════════════════════════════════════════
+
+STEP 1: LOGIN TO CPANEL
+□ Go to your hosting provider
+□ Login to cPanel for nordsafe-ehs.com (FRONTEND, not backend!)
+□ Click "File Manager"
+
+STEP 2: ENABLE HIDDEN FILES
+□ Click "Settings" (top right)
+□ Check: "Show Hidden Files (dotfiles)"
+□ Click "Save"
+
+STEP 3: GO TO WEBSITE FOLDER
+□ Navigate to: public_html/
+   (or public_html/yourdomain.com/ if addon domain)
+
+STEP 4: BACKUP (OPTIONAL)
+□ Select all files
+□ Click "Compress" → Create ZIP
+□ Download backup
+
+STEP 5: DELETE OLD FILES
+□ Delete: index.html
+□ Delete: assets/ folder
+□ Delete: old .js and .css files
+□ Keep: cgi-bin/ (if exists)
+□ Keep: .htaccess (if has other rules - we'll merge later)
+
+STEP 6: UPLOAD NEW FILES
+□ Click "Upload" button
+□ Navigate to: C:\Users\lenovo\OneDrive\Desktop\nord\nord\website\frontend\dist
+□ Select ALL files (Ctrl+A)
+□ Upload
+□ Wait for completion
+
+STEP 7: VERIFY .HTACCESS
+□ Make sure "Show Hidden Files" is ON
+□ Look for .htaccess file
+□ If missing → Create manually:
+   - Click "New File"
+   - Name: .htaccess
+   - Edit and paste content from UPLOAD_TO_CPANEL.md
+
+STEP 8: SET PERMISSIONS
+□ Right-click .htaccess
+□ Change Permissions → 644
+□ Click "Change Permissions"
+
+STEP 9: TEST
+□ Visit: https://nordsafe-ehs.com/
+□ Visit: https://nordsafe-ehs.com/blogs
+□ Visit: https://nordsafe-ehs.com/blog/1
+□ Copy URL → Open NEW tab → Paste → Should work!
+□ Refresh page → Should work!
+
+═══════════════════════════════════════════════════════════════
+
+✅ IF ALL TESTS PASS → YOU'RE DONE! 🎉
+
+❌ IF STILL NOT WORKING:
+   1. Check if .htaccess exists (enable Show Hidden Files)
+   2. Check .htaccess permissions (should be 644)
+   3. Contact hosting provider: "Please enable mod_rewrite"
+   4. Clear browser cache (Ctrl+Shift+Delete)
+   5. Try incognito mode
+
+═══════════════════════════════════════════════════════════════
+
+📧 NEED HELP?
+   - Read: UPLOAD_TO_CPANEL.md (detailed instructions)
+   - Read: DIAGNOSE_404_PROBLEM.md (troubleshooting)
+   - Take screenshots and share them
+
+═══════════════════════════════════════════════════════════════

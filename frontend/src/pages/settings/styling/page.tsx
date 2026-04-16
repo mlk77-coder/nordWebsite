@@ -11,7 +11,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 
 const LARAVEL_API_URL =
   import.meta.env.VITE_LARAVEL_API_URL ||
-  "https://backend.nordsafe-ehs.com/api";
+  "http://localhost:8000/api";
 
 interface ControlStyle {
   id: number;

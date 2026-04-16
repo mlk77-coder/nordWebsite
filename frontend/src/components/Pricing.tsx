@@ -23,7 +23,7 @@ interface Setting {
   value: string;
 }
 
-const API_BASE_URL = "https://backend.nordsafe-ehs.com/api";
+const API_BASE_URL = import.meta.env.VITE_LARAVEL_API_URL || "http://localhost:8000/api";
 
 class LaravelApiService {
   private async request<T>(
@@ -106,11 +106,11 @@ const getRegistrationUrl = (planName: string): string => {
   const normalizedPlanName = planName.toLowerCase();
 
   if (normalizedPlanName.includes("nordshield")) {
-    return `${baseUrl}?planid=1`;
+    return `${baseUrl}&planid=1`;
   } else if (normalizedPlanName.includes("nordguardian")) {
-    return `${baseUrl}?planid=2`;
+    return `${baseUrl}&planid=2`;
   } else if (normalizedPlanName.includes("nordtitan")) {
-    return `${baseUrl}?planid=3`;
+    return `${baseUrl}&planid=3`;
   }
   // Default fallback
 
@@ -544,20 +544,26 @@ const Pricing = () => {
             {t("choosePlan")}
           </p>
 
-          {/* Currency Selector - Mobile: Native Select, Desktop: Custom Dropdown */}
+          {/* Book Consultation Button */}
           <div className="flex justify-center mb-4">
-            <div className="w-64 border-2 border-accent rounded-md  shadow-xl">
-              <CustomSelect
-                value={currency}
-                onValueChange={(v) => setCurrency(v)}
-                placeholder={t("selectCurrency") ?? "Select currency"}
-                disabled={loading}
-                options={currencies.map((c) => ({
-                  value: c.code,
-                  label: `${c.name} (${c.symbol})`,
-                }))}
-              />
-            </div>
+            <Button
+              size="lg"
+              className="bg-accent hover:bg-accent/90 text-white px-8 py-6 text-lg font-semibold shadow-xl"
+              onClick={(e) => {
+                e.preventDefault();
+                console.log('Button clicked - searching for consultation section');
+                const consultationSection = document.getElementById('get-started');
+                console.log('Consultation section found:', consultationSection);
+                if (consultationSection) {
+                  consultationSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                } else {
+                  // Fallback: try to navigate using anchor
+                  window.location.hash = '#get-started';
+                }
+              }}
+            >
+              Book Your Free Consultation
+            </Button>
           </div>
         </div>
 
@@ -581,7 +587,8 @@ const Pricing = () => {
                 <CardTitle className="text-xl font-bold text-primary mb-2">
                   {plan.name}
                 </CardTitle>
-                <div className="mb-4">
+                {/* Price hidden as requested */}
+                <div className="mb-4 invisible">
                   {isOfferActive && (
                     <span className="text-lg text-muted-foreground line-through mr-2">
                       {getCurrentCurrency().symbol}{" "}
@@ -622,7 +629,7 @@ const Pricing = () => {
                   variant={plan.popular ? "default" : "outline"}
                   onClick={() => {
                     trackGetStartedClick();
-                    window.open(plan.registrationUrl, "_blank");
+                    window.location.href = plan.registrationUrl;
                   }}
                 >
                   {t("heroGetStarted")}

@@ -108,8 +108,8 @@ const BlogManagement = () => {
       setLoading(true);
       const response = await fetch(
         `${
-          import.meta.env.VITE_API_URL || "https://backend.nordsafe-ehs.com"
-        }/api/admin/blogs?page=${currentPage}&per_page=${perPage}`
+          import.meta.env.VITE_LARAVEL_API_URL || "http://localhost:8000/api"
+        }/admin/blogs?page=${currentPage}&per_page=${perPage}`
       );
 
       if (!response.ok) {
@@ -132,8 +132,8 @@ const BlogManagement = () => {
       setStatistics((prev) => ({ ...prev, loading: true }));
       const response = await fetch(
         `${
-          import.meta.env.VITE_API_URL || "https://backend.nordsafe-ehs.com"
-        }/api/admin/blogs/getStatistics`
+          import.meta.env.VITE_LARAVEL_API_URL || "http://localhost:8000/api"
+        }/admin/blogs/getStatistics`
       );
 
       if (!response.ok) {
@@ -253,8 +253,8 @@ const BlogManagement = () => {
 
       const response = await fetch(
         `${
-          import.meta.env.VITE_API_URL || "https://backend.nordsafe-ehs.com"
-        }/api/blogs/upload-image`,
+          import.meta.env.VITE_LARAVEL_API_URL || "http://localhost:8000/api"
+        }/blogs/upload-image`,
         {
           method: "POST",
           body: formDataObj,
@@ -311,8 +311,8 @@ const BlogManagement = () => {
         // Update existing blog
         const response = await fetch(
           `${
-            import.meta.env.VITE_API_URL || "https://backend.nordsafe-ehs.com"
-          }/api/blogs/${editingBlog.id}`,
+            import.meta.env.VITE_LARAVEL_API_URL || "http://localhost:8000/api"
+          }/blogs/${editingBlog.id}`,
           {
             method: "PUT",
             headers: {
@@ -332,8 +332,8 @@ const BlogManagement = () => {
         // Create new blog
         const response = await fetch(
           `${
-            import.meta.env.VITE_API_URL || "https://backend.nordsafe-ehs.com"
-          }/api/blogs`,
+            import.meta.env.VITE_LARAVEL_API_URL || "http://localhost:8000/api"
+          }/blogs`,
           {
             method: "POST",
             headers: {
@@ -368,8 +368,8 @@ const BlogManagement = () => {
     try {
       const response = await fetch(
         `${
-          import.meta.env.VITE_API_URL || "https://backend.nordsafe-ehs.com"
-        }/api/blogs/${id}`,
+          import.meta.env.VITE_LARAVEL_API_URL || "http://localhost:8000/api"
+        }/blogs/${id}`,
         {
           method: "DELETE",
         }
@@ -685,8 +685,8 @@ const BlogManagement = () => {
                                 imageInputType === "upload" &&
                                 !formData.image_url.startsWith("http")
                                   ? `${
-                                      import.meta.env.VITE_API_URL ||
-                                      "https://backend.nordsafe-ehs.com"
+                                      import.meta.env.VITE_LARAVEL_API_URL ||
+                                      "http://localhost:8000"
                                     }/storage/${formData.image_url}`
                                   : formData.image_url
                               }

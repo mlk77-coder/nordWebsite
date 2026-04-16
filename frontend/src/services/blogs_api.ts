@@ -1,5 +1,5 @@
 // src/services/blogs_api
-const API_BASE_URL = "https://backend.nordsafe-ehs.com/api";
+const API_BASE_URL = import.meta.env.VITE_LARAVEL_API_URL || "http://localhost:8000/api";
 
 export interface BlogPost {
   id: string | number;

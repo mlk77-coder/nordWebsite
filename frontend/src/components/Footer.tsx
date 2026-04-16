@@ -33,6 +33,14 @@ const Footer = () => {
               <li><a href="/#about" className="hover:text-accent transition-colors">{t("about")}</a></li>
               <li><a href="/#pricing" className="hover:text-accent transition-colors">{t("pricing")}</a></li>
               <li><a href="/blogs" className="hover:text-accent transition-colors">{t("blogs")}</a></li>
+              <li>
+                <button 
+                  onClick={() => (window as any).reopenCookieSettings?.()}
+                  className="hover:text-accent transition-colors text-left"
+                >
+                  {t("cookieSettings")}
+                </button>
+              </li>
             </ul>
           </div>
 

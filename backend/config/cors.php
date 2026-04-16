@@ -6,7 +6,7 @@ return [
 
     'allowed_methods' => ['*'],
 
-    'allowed_origins' => ['http://localhost:3000', 'https://frontend.nordsafe-ehs.com'],
+    'allowed_origins' => ['http://localhost:3000', 'http://localhost:8080', 'http://localhost:5173', 'https://frontend.nordsafe-ehs.com'],
 
     'allowed_origins_patterns' => [],
 

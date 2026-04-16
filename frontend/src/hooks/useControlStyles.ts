@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 
-const LARAVEL_API_URL = import.meta.env.VITE_LARAVEL_API_URL || "https://backend.nordsafe-ehs.com/api";
+const LARAVEL_API_URL = import.meta.env.VITE_LARAVEL_API_URL || "http://localhost:8000/api";
 
 interface ControlStyle {
   id: number;

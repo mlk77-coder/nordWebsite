@@ -125,7 +125,7 @@ const CustomSelect = ({
 
 const LARAVEL_API_URL =
   import.meta.env.VITE_LARAVEL_API_URL ||
-  "https://backend.nordsafe-ehs.com/api";
+  "http://localhost:8000/api";
 
 const ConsultationBooking = () => {
   const { t, language } = useLanguage();

@@ -13,7 +13,7 @@ import {
 import { X } from "lucide-react";
 import { Copy, Check } from "lucide-react";
 
-const API_BASE_URL = "https://backend.nordsafe-ehs.com/api";
+const API_BASE_URL = import.meta.env.VITE_LARAVEL_API_URL || "http://localhost:8000/api";
 
 interface OfferTexts {
   limited_time: string;

@@ -12,21 +12,8 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware) {
-        // Add global middleware if needed
-        // $middleware->web(append: [
-        //     \Illuminate\Http\Middleware\HandleCors::class,
-        // ]);
-        
-        // Or for API routes specifically:
-        $middleware->api(prepend: [
-            \Illuminate\Http\Middleware\HandleCors::class,
-        ]);
-        
-        // If you're using Sanctum for SPA authentication
-        // $middleware->api(prepend: [
-        //     \Laravel\Sanctum\Http\Middleware\EnsureFrontendRequestsAreStateful::class,
-        //     \Illuminate\Http\Middleware\HandleCors::class,
-        // ]);
+        // CORS is handled by ForceCors middleware in app/Http/Kernel.php
+        // Do not add HandleCors here to avoid duplicate headers
     })
     ->withExceptions(function (Exceptions $exceptions) {
         //

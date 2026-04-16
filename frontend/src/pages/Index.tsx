@@ -4,7 +4,8 @@ import Hero from "@/components/Hero";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import Services from "@/components/Services";
 import About from "@/components/About";
-import Pricing from "@/components/Pricing";
+import CoreCapabilities from "@/components/CoreCapabilities";
+import PilotAccess from "@/components/PilotAccess";
 import PaymentMethods from "@/components/PaymentMethods";
 import AppDownload from "@/components/AppDownload";
 import ConsultationBooking from "@/components/ConsultationBooking";
@@ -57,7 +58,8 @@ const Index = () => {
       <main>
         <Hero />
         <Services />
-        <Pricing />
+        <CoreCapabilities />
+        <PilotAccess />
         <AppDownload />
         <About />
         <WhyChooseUs />
